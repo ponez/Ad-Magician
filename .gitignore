@@ -1,0 +1,11 @@
+node_modules
+.env.local
+.env
+.next
+.env.development.local
+.env.test.local
+.env.production.local
+apricot-pine-follower.client_secret.txt
+next-build
+public
+env.local
